@@ -31,6 +31,19 @@ Our work involves proposing a low-cost, low-power, and accurate method to measur
 
 The canopy height estimation component of the project involved creating a sensor pod deployable by telescopic pole. The sensor pod acts as a wireless access point, allowing any browser-equipped devices to connect to it. While the operator elevates the pod, a real-time video feed displays the pod’s progress. Once the canopy has been reached, the operator may capture altitude measurements and store them to disk for later processing. 
 
+![Canopy Height Estimation Sensor Pod Architecture](https://github.com/UCSD-E4E/mangrove-special-/blob/master/mangrove-special-/documents/images/canopy_height_arch.png)
+
+At the center of our architecture, we use a Raspberry Pi Zero W as the controller of the whole system. The Pi provides a relatively low-powered microcontroller capable of interfacing with each of the various sensors. Additionally, the Pi Zero W comes equipped with built-in WiFi capabilities, allowing us to configure the Pi to act as an access point to connect to with external browser-equipped devices.
+
+We use a Lithium Ion Polymer Battery, providing 3.7V at 500mAh, to power our system. Since the Pi expects an input voltage of 5V, we use the PowerBoost 1000 Charger - Rechargeable 5V Lipo USB Boost as a power adapter to step the input voltage up to 5V. This power adapter also allows us to plug in to a charging cable to recharge the battery between uses or during use.
+
+Our altitude measurements are taken by the MPL3115A2 - I2C Barometric Pressure/Altitude/Temperature Sensor. This sensor communicates with the Pi over an I2C interface, and can provide within 0.3 meter accuracy.
+
+We use the Smraza Raspberry Pi Camera Module, a fish-eye camera to provide a real-time video feed from the point of view of the sensor pod.
+
+Finally, we are still in active development of the external structure and docking mechanism. We have prototyped with a wire mesh frame and water bottle, and produced the first iteration of a 3D printed housing with a built-in tapered docking mechanism. Future work will entail 3D printing a more refined structure that better accounts for airflow and protection of the various components before the system is deployed in the field for actual use.
+
+
 ### References 
 
 Fatoyinbo, T. and Simard, M. (2012). Height and biomass of mangroves in Africa from ICESat/GLAS and SRTM. International Journal of Remote Sensing, 34(2), pp.668-681.
