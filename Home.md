@@ -26,3 +26,22 @@ One important variable for the biomass calculation is the height of the canopy. 
 Current methods of estimating canopy height used by other facilities involve using an airborne drone equipped with Light Detection and Ranging (LiDAR) (Simard et al., 2006), (Lee and Fatoyinbo, 2015), (Fatoyinbo and Simard, 2012).  However, each study reports root mean squared errors ranging from around 1 meter (Lee and Fatoyinbo, 2015) to 3.55 meters (Fatoyinbo and Simard, 2012). Although our current PVC approach is too unwieldy to continue and fails to scale to canopy heights larger than around 10 meters, it results in a much more accurate measurement, within 1 meter. Additionally, drones powerful enough to deploy large LiDAR systems tend to be too expensive to use on a large scale, and may require up to three operators - the pilot (flies the drone), the data manager (handles the payload and records data), and the visual observer (watches for potential safety issues and assists pilot with general operations). Quality LiDAR drone systems may cost upwards of $50,000, potentially reaching as much as $250,000.
 
 Our work involves proposing a low-cost, low-power, and accurate method to measure canopy heights. We present a sensor pod deployable by telescopic pole to improve upon our existing methods and allow for better scalability.
+
+### Project Overview
+
+The canopy height estimation component of the project involved creating a sensor pod deployable by telescopic pole. The sensor pod acts as a wireless access point, allowing any browser-equipped devices to connect to it. While the operator elevates the pod, a real-time video feed displays the pod’s progress. Once the canopy has been reached, the operator may capture altitude measurements and store them to disk for later processing. 
+
+### References 
+
+Fatoyinbo, T. and Simard, M. (2012). Height and biomass of mangroves in Africa from ICESat/GLAS and SRTM. International Journal of Remote Sensing, 34(2), pp.668-681.
+
+Lee, S. and Fatoyinbo, T. (2015). TanDEM-X Pol-InSAR Inversion for Mangrove Canopy Height Estimation. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 8(7), pp.3608-3618.
+
+Simard, M., Zhang, K., Rivera-Monroy, V., Ross, M., Ruiz, P., Castañeda-Moya, E., Twilley, R. and Rodriguez, E. (2006). Mapping Height and Biomass of Mangrove Forests in Everglades National Park with SRTM Elevation Data. Photogrammetric Engineering & Remote Sensing, 72(3), pp.299-311.
+
+Support.garmin.com. (2019). GPS Accuracy | Garmin Support. [online] Available at: https://support.garmin.com/en-US/?faq=aZc8RezeAb9LjCDpJplTY7 [Accessed 13 Jun. 2019].
+
+Jachowski, N., Quak, M., Friess, D., Duangnamon, D., Webb, E. and Ziegler, A. (2013). Mangrove biomass estimation in Southwest Thailand using machine learning. Applied Geography, 45, pp.311-321.
+
+Errors, C. and (RTK), R. (2019). Real-Time Kinematic (RTK). [online] NovAtel. Available at: https://www.novatel.com/an-introduction-to-gnss/chapter-5-resolving-errors/real-time-kinematic-rtk/ [Accessed 13 Jun. 2019].
+
