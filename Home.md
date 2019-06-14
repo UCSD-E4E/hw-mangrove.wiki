@@ -29,9 +29,19 @@ Our work involves proposing a low-cost, low-power, and accurate method to measur
 
 ### Project Overview
 
+The RTK GPS Device is a system that can withstand the conditions that exist within the mangrove ecosystem. Typical devices, such as the handheld Garmin GPS, are portable and easy to bring in these environments. However, they yield an error range up to 15 meters and significantly skews our data as the surveyed quadrats are only 4 m2. Our customized RTK GPS system combines the accuracy of an RTK device and encloses it in a water-proof case that can be brought into the mangroves, improving the precision of our coordinates while keeping the entire system robust. 
+
+We used an RTK-2 module to continuously obtain GPS coordinates in real time and powered it by an 6600 mAh battery. These components were stored within a laser cut front plate, using buttons to control the system and a Raspberry Pi with a screen to view. The entire system is enclosed within a weatherproof Apache case for protection against mud and water. 
+
+![](https://github.com/UCSD-E4E/mangrove-special-/blob/master/mangrove-special-/documents/images/gps.png)
+
+We also designed an interface that can be accessed through mobile phones to provide an easy way of tracking current location and marking previously surveyed locations. This component is written in Python, using flask and Leaflet to put the GUI on a webpage with detailed maps. Future work will involve putting the maps offline so they can be used anywhere and including more options for tracking. 
+
+![](https://github.com/UCSD-E4E/mangrove-special-/blob/master/mangrove-special-/documents/images/gps_gui.png)
+
 The canopy height estimation component of the project involved creating a sensor pod deployable by telescopic pole. The sensor pod acts as a wireless access point, allowing any browser-equipped devices to connect to it. While the operator elevates the pod, a real-time video feed displays the pod’s progress. Once the canopy has been reached, the operator may capture altitude measurements and store them to disk for later processing. 
 
-![Canopy Height Estimation Sensor Pod Architecture](https://github.com/UCSD-E4E/mangrove-special-/blob/master/mangrove-special-/documents/images/canopy_height_arch.png)
+![Canopy Height Estimation Sensor Pod Architecture](https://github.com/UCSD-E4E/mangrove-special-/blob/master/mangrove-special-/documents/images/canopy_height_arch2.png)
 
 At the center of our architecture, we use a Raspberry Pi Zero W as the controller of the whole system. The Pi provides a relatively low-powered microcontroller capable of interfacing with each of the various sensors. Additionally, the Pi Zero W comes equipped with built-in WiFi capabilities, allowing us to configure the Pi to act as an access point to connect to with external browser-equipped devices.
 
